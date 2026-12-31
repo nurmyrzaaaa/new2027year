@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>С Новым 2027 годом! ❄️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, serif;
+  color: white;
+  text-align: center;
+  background: linear-gradient(145deg, #10152e, #26365d, #10152e);
+  overflow-x: hidden;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px 15px;
+  position: relative;
+  z-index: 2;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.card {
+  width: 100%;
+  max-width: 550px;
+  padding: 30px 22px;
+  border: 1px solid #e5c77d;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.09);
+  box-shadow: 0 0 40px #d8b96d33;
+  backdrop-filter: blur(9px);
+}
+
+h1 {
+  color: #f9dc91;
+  font-size: clamp(34px, 9vw, 49px);
+}
+
+h2 {
+  color: #f9dc91;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.divider {
+  color: #f9dc91;
+  letter-spacing: 8px;
+  margin: 18px;
+}
+
+button {
+  background: linear-gradient(135deg, #f9df9c, #d9ad56);
+  color: #171b38;
+  border: none;
+  border-radius: 30px;
+  padding: 15px 30px;
+  font-size: 17px;
+  font-family: Georgia, serif;
+  cursor: pointer;
+  margin: 12px 5px;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.language {
+  color: #f9dc91;
+  font-size: 22px;
+  margin-top: 25px;
+}
+
+.art {
+  width: 100%;
+  max-width: 390px;
+  display: block;
+  margin: 10px auto;
+}
+
+/* Snow animation */
+
+.snow {
+  position: fixed;
+  top: -25px;
+  z-index: 5;
+  pointer-events: none;
+  color: white;
+  animation: snowfall linear forwards;
+}
+
+@keyframes snowfall {
+  to {
+    transform: translate(45px, 110vh);
+  }
+}
+
+/* Poll */
+
+.question {
+  color: #f9dc91;
+  font-size: 25px;
+  line-height: 1.4;
+}
+
+.option {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  padding: 16px 12px;
+  border: 1px solid #d7bd80;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.07);
+  color: white;
+  font-size: 16px;
+  text-align: left;
+  font-family: Georgia, serif;
+  cursor: pointer;
+}
+
+.option.selected {
+  background: #e5c77d;
+  color: #171b38;
+  border-color: white;
+}
+
+.result {
+  color: #fff0bd;
+  font-size: 19px;
+  line-height: 1.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1: WELCOME -->
+
+<section class="page" id="page1">
+<div class="card">
+
+  <div class="divider">✦ ❄ ✦</div>
+
+  <h1>С Новым 2027 годом!</h1>
+
+  <p>
+    Пусть начинается новая глава,
+    наполненная счастьем, любовью
+    и чудесами! ✨
+  </p>
+
+  <!-- Kyrgyz yurt and Christmas tree -->
+
+  <svg class="art" viewBox="0 0 400 250"
+       xmlns="http://www.w3.org/2000/svg">
+
+    <!-- Moon -->
+    <circle cx="330" cy="40" r="25" fill="#f9dc91"/>
+    <circle cx="341" cy="30" r="24" fill="#26365d"/>
+
+    <!-- Stars -->
+    <g fill="#fff0b5">
+      <path d="M55 35 L60 47 L72 52 L60 57 L55 69 L50 57 L38 52 L50 47Z"/>
+      <path d="M280 85 L284 94 L293 98 L284 102 L280 111 L276 102 L267 98 L276 94Z"/>
+      <circle cx="120" cy="55" r="3"/>
+      <circle cx="225" cy="35" r="3"/>
+    </g>
+
+    <!-- Christmas tree -->
+    <path d="M310 170 L340 105 L370 170Z" fill="#28664e"/>
+    <path d="M317 145 L340 80 L363 145Z" fill="#347d5a"/>
+    <path d="M325 115 L340 55 L355 115Z" fill="#4a9368"/>
+    <rect x="335" y="170" width="10" height="24" fill="#9b653c"/>
+
+    <g fill="#f9dc91">
+      <circle cx="340" cy="83" r="5"/>
+      <circle cx="327" cy="139" r="5"/>
+      <circle cx="355" cy="150" r="5"/>
+      <circle cx="340" cy="122" r="5"/>
+      <path d="M340 47 L345 57 L357 58 L348 66 L350 78 L340 72 L330 78 L332 66 L323 58 L335 57Z"/>
+    </g>
+
+    <!-- Yurt -->
+    <path d="M35 155 Q40 85 135 65 Q230 85 235 155Z"
+          fill="#eee1c5" stroke="#c9a96a" stroke-width="4"/>
+
+    <path d="M40 143 Q135 75 230 143"
+          fill="none" stroke="#b78648" stroke-width="4"/>
+
+    <path d="M53 126 Q135 83 217 126"
+          fill="none" stroke="#a65c48" stroke-width="3"/>
+
+    <path d="M35 155 L235 155 L235 205 L35 205Z"
+          fill="#e8d4aa" stroke="#b78648" stroke-width="4"/>
+
+    <path d="M35 170 L235 170 M35 191 L235 191"
+          stroke="#a65c48" stroke-width="3"/>
+
+    <g fill="none" stroke="#a65c48" stroke-width="2">
+      <path d="M55 174 q10 -12 20 0 q-10 12 -20 0Z"/>
+      <path d="M95 174 q10 -12 20 0 q-10 12 -20 0Z"/>
+      <path d="M135 174 q10 -12 20 0 q-10 12 -20 0Z"/>
+      <path d="M175 174 q10 -12 20 0 q-10 12 -20 0Z"/>
+      <path d="M205 174 q10 -12 20 0 q-10 12 -20 0Z"/>
+    </g>
+
+    <!-- Door -->
+    <path d="M105 205 L105 164 Q135 130 165 164 L165 205Z"
+          fill="#704633" stroke="#b78648" stroke-width="3"/>
+
+    <!-- Snow -->
+    <path d="M0 207 Q100 190 200 210 Q300 190 400 205 L400 250 L0 250Z"
+          fill="#e6edf8"/>
+
+    <g fill="white">
+      <circle cx="20" cy="220" r="3"/>
+      <circle cx="260" cy="225" r="4"/>
+      <circle cx="375" cy="215" r="3"/>
+    </g>
+
+  </svg>
+
+  <p>
+    Жаңы жыл жакшылыктар менен келсин! ❤️
+  </p>
+
+  <div class="divider">✦ ❄ ✦</div>
+
+  <button onclick="goToPage(2)">
+    Продолжить →
+  </button>
+
+</div>
+</section>
+
+
+<!-- PAGE 2: POLL -->
+
+<section class="page hidden" id="page2">
+<div class="card">
+
+  <div class="divider">✧ ❄ ✧</div>
+
+  <h1>Давайте вспомним...</h1>
+
+  <div class="question">
+    Каким был ваш 2026 год?
+  </div>
+
+  <p>
+    Выберите вариант, который лучше
+    всего описывает ваш год ❤️
+  </p>
+
+  <button class="option"
+    onclick="selectAnswer(this, 0)">
+    ❤️ Насыщенным и счастливым
+  </button>
+
+  <button class="option"
+    onclick="selectAnswer(this, 1)">
+    🥹 Сложным, но поучительным
+  </button>
+
+  <button class="option"
+    onclick="selectAnswer(this, 2)">
+    🌱 Годом больших перемен
+  </button>
+
+  <button class="option"
+    onclick="selectAnswer(this, 3)">
+    ✨ Годом исполнения мечты
+  </button>
+
+  <p id="error" style="color:#f9dc91; display:none;">
+    Пожалуйста, выберите один вариант ❤️
+  </p>
+
+  <button onclick="submitAnswer()">
+    Продолжить →
+  </button>
+
+</div>
+</section>
+
+
+<!-- PAGE 3: GREETINGS -->
+
+<section class="page hidden" id="page3">
+<div class="card">
+
+  <div class="divider">✧ ❄ ✧</div>
+
+  <h1>С Новым 2027 годом!</h1>
+
+  <div class="language">
+    🇷🇺 С Новым годом!
+  </div>
+
+  <p>
+    Пусть 2027 год принесёт вам счастье,
+    крепкое здоровье, искреннюю любовь,
+    семейное благополучие и множество
+    счастливых моментов.
+
+    Пусть сбываются самые заветные мечты,
+    открываются новые возможности,
+    а каждый день будет наполнен
+    теплом, добром и улыбками!
+  </p>
+
+  <div class="divider">✦ ✦ ✦</div>
+
+  <div class="language">
+    🇰🇬 Жаңы 2027-жылыңыздар менен!
+  </div>
+
+  <p>
+    Жаңы жыл ар бириңиздерге бакыт,
+    бекем ден соолук, үй-бүлөлүк ынтымак,
+    сүйүү жана ийгиликтерди алып келсин!
+
+    Ар бир күнүңүздөр кубанычка толуп,
+    тилеген тилектериңиздер орундалып,
+    алдыга койгон максаттарыңыздарга
+    жетүү насип кылсын!
+  </p>
+
+  <div class="divider">❄ ✧ ❄</div>
+
+  <h2>А теперь лично для вас ❤️</h2>
+
+  <p id="personalWish" class="result"></p>
+
+  <div class="divider">✦ ❄ ✦</div>
+
+  <h2>С любовью! ❤️</h2>
+  <p>Жаңы жылыңыздар менен!</p>
+
+  <button onclick="goToPage(1)">
+    На главную ↺
+  </button>
+
+</div>
+</section>
+
+
+<script>
+
+// Navigation between pages
+
+function goToPage(number) {
+  document.querySelectorAll(".page").forEach(page => {
+    page.classList.add("hidden");
+  });
+
+  document.getElementById("page" + number)
+    .classList.remove("hidden");
+
+  window.scrollTo(0, 0);
+}
+
+// Poll answers
+
+let selectedAnswer = null;
+
+const wishes = [
+  "Пусть 2027 год будет ещё счастливее! Пусть улыбок станет больше, мечты сбываются, а рядом всегда будут любимые люди. ❤️",
+
+  "Пусть все трудности останутся позади. Желаю вам сил, спокойствия, новых возможностей и много поводов для радости. 🥹",
+
+  "Пусть каждая перемена в 2027 году ведёт вас к лучшему. Пусть впереди ждут удивительные открытия и прекрасные события! 🌱",
+
+  "Пусть в новом году сбываются даже самые смелые мечты. Желаю новых побед, вдохновения и незабываемых счастливых моментов! ✨"
+];
+
+function selectAnswer(button, index) {
+  selectedAnswer = index;
+
+  document.querySelectorAll(".option").forEach(option => {
+    option.classList.remove("selected");
+  });
+
+  button.classList.add("selected");
+
+  document.getElementById("error").style.display = "none";
+}
+
+function submitAnswer() {
+  if (selectedAnswer === null) {
+    document.getElementById("error").style.display = "block";
+    return;
+  }
+
+  document.getElementById("personalWish").textContent =
+    wishes[selectedAnswer];
+
+  goToPage(3);
+}
+
+// Falling snow animation
+
+function createSnow() {
+  const snow = document.createElement("div");
+
+  snow.className = "snow";
+  snow.textContent = Math.random() > 0.5 ? "❄" : "✧";
+
+  snow.style.left = Math.random() * 100 + "vw";
+  snow.style.fontSize = (10 + Math.random() * 15) + "px";
+  snow.style.opacity = 0.4 + Math.random() * 0.6;
+  snow.style.animationDuration = (5 + Math.random() * 7) + "s";
+
+  document.body.appendChild(snow);
+
+  setTimeout(() => snow.remove(), 13000);
+}
+
+setInterval(createSnow, 180);
+
+</script>
+
+</body>
+</html>
